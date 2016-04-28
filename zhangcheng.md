@@ -9,7 +9,7 @@
 <a href="https://github.com/shenchuanwh/dance/wiki/supportus">&nbsp;支持我们&nbsp;</a> 
 <a href="https://github.com/shenchuanwh/dance/wiki/mediareport">&nbsp;媒体报道&nbsp;</a> 
 
-## **2016 年新唐人电视台第七届「全世界中国古典舞大赛」章程**
+### **2016 年新唐人电视台第七届「全世界中国古典舞大赛」章程**
 
 下载2016新唐人「全世界中国古典舞大赛」报名表
 
