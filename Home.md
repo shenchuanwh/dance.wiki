@@ -1,4 +1,14 @@
 <a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank"><img src="https://cloud.githubusercontent.com/assets/18714511/14880349/b044db78-0d71-11e6-9aca-26e0d47bcc07.png"></a>
+
+<a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank">&nbsp;官方视频&nbsp;</a> 
+<a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank">&nbsp;大赛章程&nbsp;</a>
+<a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank">&nbsp;报名参赛&nbsp;</a> 
+<a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank">&nbsp;历届比赛&nbsp;</a> 
+<a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank">&nbsp;赛况图片&nbsp;</a> 
+<a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank">&nbsp;联络我们&nbsp;</a> 
+<a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank">&nbsp;支持我们&nbsp;</a> 
+<a href="http://d1zsng9cxdrwyc.cloudfront.net/video/dance.mp4" target="_blank">&nbsp;媒体报道&nbsp;</a> 
+
 ## **2016新唐人第七届全世界中国古典舞大赛开始报名**
 
 中国古典舞是灿烂的中华五千年传统文化的瑰宝。随著神韵艺术团的全球巡演，中国古典舞的艺术魅力正风靡世界。新唐人电视臺诚 邀世 界各 地中 国古 典舞 好手参加第七届“全世界中国古典舞大赛”。在国际的舞臺上展现您的才华，并共同推动中国古典舞的弘扬和交流。本届舞蹈大赛将分爲亚太初赛区和欧美 初赛区。亚太初赛将於7月在香港举行，欧美初赛以及複赛和决赛将於10月在美国纽约举行。请持续关注本网站的大赛信息。
