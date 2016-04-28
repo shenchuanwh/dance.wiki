@@ -15,6 +15,9 @@
 2. 电子邮件：下载报名表 (见下)，列印、填写后，扫瞄到电脑中用电子邮件发给大赛组委会：
      dance@globalcompetitions.org
 3. 邮局邮寄：下载报名表 (见下)，列印、填写后，邮寄给大赛组委会：
+
      229 W. 28th Street, 7th Floor, New York, NY 10001, U.S.A.
 4. 电话：1-646-736-2988.
 5. 传真：下载报名表 (见下)，列印、填写后，发传真给 1-212-918-3479.
+
+<a href="https://github.com/shenchuanwh/dance/files/240385/Dance_2016_RegistrationForm_V1-1-12-16.pdf" target="_blank">下载2016新唐人「全世界中国古典舞大赛」报名表</a> 
