@@ -27,7 +27,8 @@
 
 <a href="https://github.com/shenchuanwh/dance/files/240385/Dance_2016_RegistrationForm_V1-1-12-16.pdf" target="_blank">&nbsp;&nbsp;&nbsp;&nbsp;下载2016新唐人「全世界中国古典舞大赛」报名表</a> 
 
-
+-
+-
 
 ######一键翻墙 ✪ 简单快速的翻墙软件 ✪ 即时更新
 ✓完全免费 &nbsp;&nbsp;&nbsp; ✓免安装  &nbsp;&nbsp;&nbsp;  ✓无插件无广告  &nbsp;&nbsp;&nbsp;   [【软件介绍】](https://github.com/tomalltruthforyou/truth/issues/1)
