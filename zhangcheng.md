@@ -87,7 +87,7 @@
 1. 决赛时，参赛选手需表演剧目（可更换剧目），以及自选动作组合或规定动作组合（只需一种）。
 1. 规定动作内容：
 
-![image](https://cloud.githubusercontent.com/assets/18714511/14884363/ab87bea0-0d87-11e6-94bb-166617808332.png) 
+![image](https://cloud.githubusercontent.com/assets/18714511/14912884/845b7bc6-0e42-11e6-8360-2504df519eec.jpg) 
 
 ######说明[2]：
 
