@@ -10,3 +10,5 @@
 <a href="https://github.com/shenchuanwh/dance/wiki/mediareport">&nbsp;媒体报道&nbsp;</a> 
 
 #### **赛况图片**
+
+<a href="http://d12gciiepgo8vf.cloudfront.net/international-classical-chinese-dance-competition-photo-galleries">點擊觀看</a>
