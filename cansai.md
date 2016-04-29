@@ -2,7 +2,7 @@
 
 <a href="https://github.com/shenchuanwh/dance/wiki">&nbsp;網站主頁&nbsp;</a> 
 <a href="https://github.com/shenchuanwh/dance/wiki/zhangcheng">&nbsp;大赛章程&nbsp;</a>
-<a href="https://github.com/shenchuanwh/dance/wiki/cansai">&nbsp;报名参赛&nbsp;</a> 
+<a href="https://github.com/shenchuanwh/dance/wiki/cansai"><font color="red">&nbsp;报名参赛&nbsp;</font></a> 
 <a href="https://github.com/shenchuanwh/dance/wiki/lijiebisai">&nbsp;历届比赛&nbsp;</a> 
 <a href="https://github.com/shenchuanwh/dance/wiki/saikuang">&nbsp;赛况图片&nbsp;</a> 
 <a href="https://github.com/shenchuanwh/dance/wiki/contactus">&nbsp;联络我们&nbsp;</a> 
