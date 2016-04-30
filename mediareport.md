@@ -11,8 +11,6 @@
 
 #### **媒体报道**
 
-[以舞會友 古韻歸來 10月紐約開賽](http://d1942llqo7gp35.cloudfront.net/b5/16/3/16/n4664276.htm)
-
 <a href="http://d1942llqo7gp35.cloudfront.net/b5/16/3/16/n4664276.htm" target="_blank">以舞會友 古韻歸來 10月紐約開賽</a>
 
-http://www.epochtimes.com/b5/16/3/19/n4666187.htm
+<a href="http://d1942llqo7gp35.cloudfront.net/b5/16/3/19/n4666187.htm" target="_blank">中國古典舞大賽亞太初賽定於7月香港舉行</a>
