@@ -11,6 +11,6 @@
 
 #### **媒体报道**
 
-http://www.epochtimes.com/b5/16/3/16/n4664276.htm
+[以舞會友 古韻歸來 10月紐約開賽](http://d1942llqo7gp35.cloudfront.net/b5/16/3/16/n4664276.htm)
 
 http://www.epochtimes.com/b5/16/3/19/n4666187.htm
